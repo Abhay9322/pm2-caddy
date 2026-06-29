@@ -19,6 +19,10 @@ app.get("/health", (req, res) => {
 });
 
 app.get("/crash", (req, res) => {
+    res.status(200).json({
+        status: "OK",
+        message: "App is crashed"
+    });
     process.exit(1);
 });
 
